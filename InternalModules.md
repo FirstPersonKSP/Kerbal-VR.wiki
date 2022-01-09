@@ -27,4 +27,4 @@ A grabbable throttle lever.  Analogue of the stock module InternalLeverThrottle.
 * `angleMin` - The rotation angle when the throttle is at minimum, in degrees.  Defaults to -1.
 * `angleMax` - The rotation angle when the throttle is at maximum, in degrees.  Defaults to -90.
 * `axis` - The rotation axis.  Defaults to 1,0,0
-* `speed` - The movement speed of the lever when being controlled with the mouse.  Has no effect in VR.
+* `speed` - The movement speed of the lever when being controlled with the mouse.  Has no effect in VR.  Defaults to 1.5.
