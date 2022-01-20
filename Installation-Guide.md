@@ -2,7 +2,7 @@ This is complicated, please follow the steps carefully.
 
 # Install IVA Mods
 
-* https://github.com/Mihara/RasterPropMonitor/releases/download/v0.30.6/RasterPropMonitor.0.30.6.zip
+* https://github.com/JonnyOThan/RasterPropMonitor/releases/download/v0.31.6/RasterPropMonitor-v0.31.6.zip
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
 * https://github.com/DemonEin/DE_IVAExtension/releases/download/v1.0.2/DE_IVAExtension_1.0.2.zip
 * https://spacedock.info/mod/1204/ASET%20Props
