@@ -1,6 +1,6 @@
 This is complicated, please follow the steps carefully.
 
-# Install IVA Mods
+# 1. Install IVA Mods
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases/download/v0.31.6/RasterPropMonitor-v0.31.6.zip
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
@@ -15,7 +15,13 @@ This is complicated, please follow the steps carefully.
 
 ** NOTE: This mod contains a JSI folder which you MUST merge with the one from RasterPropMonitor.  They are two separate mods in the same directory!  Also, you should delete the MiniAVC.dll file inside the JSI directory that comes with this mod - it's out of date.
 
-At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can.
+* https://spacedock.info/mod/110/QuickStart
+
+Since the VR mod does not support any kind of UI, this mod is useful for getting you directly into the last ship you flew.
+
+# 2. Verify
+
+At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can.  If you can't, you installed something wrong and there's no point in continuing until you fix it.
 
 # Install VR Mod:
 
