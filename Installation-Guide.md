@@ -12,7 +12,8 @@ This is complicated, please follow the steps carefully.
 ## Optional, but useful:
 
 * https://github.com/linuxgurugamer/VesselViewer/releases/download/0.8.8.6/VesselView-1.12.0-0.8.8.6.zip
-** NOTE: This mod contains a JSI folder which you MUST merge with the one from RasterPropMonitor.  They are two separate mods in the same directory!
+
+** NOTE: This mod contains a JSI folder which you MUST merge with the one from RasterPropMonitor.  They are two separate mods in the same directory!  Also, you should delete the MiniAVC.dll file inside the JSI directory that comes with this mod - it's out of date.
 
 At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can.
 
