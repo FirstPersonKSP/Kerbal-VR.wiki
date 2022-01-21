@@ -1,6 +1,6 @@
-This mod is intended to be used with [RasterPropMonitor](https://forum.kerbalspaceprogram.com/index.php?/topic/190737-18x-112x-rasterpropmonitor-adopted/).  If you're just getting started, you should also install [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-17x-de_ivaextension-for-all-the-stock-pod-ivas/) and [ASET IVA for Making History Pods](https://forum.kerbalspaceprogram.com/index.php?/topic/187162-17xaset-iva-for-making-history-pods/) to make sure you have interactive IVAs for all the stock command pods.
+See the installation guide: https://github.com/JonnyOThan/Kerbal-VR/wiki/Installation-Guide
 
-To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.
+To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.  Only buttons are currently supported - not switches, not knobs, and not covers over buttons (you can push buttons through the cover).  If you find a button that doesn't work when pressed, let me know about it.
 
 To control throttle, use the grip button on your controller to grab the throttle lever (usually attached to the left side of the seat) and push it forward.
 
