@@ -1,4 +1,4 @@
-This is complicated, please follow the steps carefully.
+This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
 
 # 1. Install IVA Mods
 
