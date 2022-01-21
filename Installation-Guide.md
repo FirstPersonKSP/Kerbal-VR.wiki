@@ -20,10 +20,13 @@ Since the VR mod does not support any kind of UI, this mod is useful for getting
 
 # 2. Verify
 
-At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can.  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
+At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can (these are the only supported cockpits right now).  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
 
 # 3. Install VR Mod
 
-1. Download this zip file:
+1. Download this zip file: https://github.com/JonnyOThan/Kerbal-VR/releases/download/v0.1.0/KerbalVR-0.1.0.zip
 2. Run vrinstaller.exe and point it at your KSP install.  This will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).
 3. Copy the GameData and KSP_x64_Data folders to your root KSP directory (they should merge with the directories that are already there).
+4. Launch the game and configure the QuickStart buttons to load up the ship that's on your launchpad.
+
+See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
