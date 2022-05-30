@@ -1,6 +1,12 @@
 See the installation guide: https://github.com/JonnyOThan/Kerbal-VR/wiki/Installation-Guide
 
-To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.  Only buttons are currently supported - not switches, not knobs, and not covers over buttons (you can push buttons through the cover).  If you find a button that doesn't work when pressed, let me know about it.
+To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.
+
+To move switches, extend your index finger and move the switch up or down.  Moving quickly generally works better.
+
+Some switches and buttons have covers; in order to move or press them you must fully open the cover by lifting it with your index finger.
+
+Some cockpits have twistable knobs.  To turn these, activate the "thumb" and "index" actions (B and Trigger on quest 2) and turn your hand.
 
 To control throttle, use the grip button on your controller to grab the throttle lever (usually attached to the left side of the seat) and push it forward.
 
