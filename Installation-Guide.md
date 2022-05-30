@@ -20,7 +20,7 @@ Since the VR mod does not support any kind of UI, this mod is useful for getting
 
 # 2. Verify
 
-At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can (these are the only supported cockpits right now).  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
+At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can (other cockpits may not be supported yet).  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
 
 # 3. Install VR Mod
 
