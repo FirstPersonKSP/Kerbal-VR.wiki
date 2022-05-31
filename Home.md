@@ -1,5 +1,7 @@
 Welcome to the Kerbal-VR wiki!
 
+This mod is still in very early development.  The primary focus is on flying a ship in IVA, and as such no other scenes are supported: map mode, VAB, any kind of UI interaction, etc.  Keeping that in mind, you are welcome to try it out and report any issues or feedback. 
+
 Demo flight to orbit and back: https://www.twitch.tv/videos/1313229804
 
 Installation Guide (Start Here): https://github.com/JonnyOThan/Kerbal-VR/wiki/Installation-Guide
