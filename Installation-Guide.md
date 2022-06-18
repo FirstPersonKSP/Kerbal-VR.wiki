@@ -1,16 +1,21 @@
 This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
 
-# 1. Install IVA Mods
+# 1. Install IVA Dependencies
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases/download/v0.31.6/RasterPropMonitor-v0.31.6.zip
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
-* https://github.com/DemonEin/DE_IVAExtension/releases/download/v1.0.2/DE_IVAExtension_1.0.2.zip
 * https://spacedock.info/mod/1204/ASET%20Props
 * https://github.com/linuxgurugamer/ToolbarControl/releases/download/0.1.9.6/ToolbarControl-1.12.0-0.1.9.6.zip
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases/download/0.1.10.17/ClickThroughBlocker-1.12.0-0.1.10.17.zip
 * https://spacedock.info/mod/110/QuickStart
 
 Since the VR mod does not support any kind of UI, this mod is useful for getting you directly into the last ship you flew.
+
+# 2. Install an IVA Pack
+
+* https://github.com/JonnyOThan/KSA-IVA-Upgrade/releases - the mk1pod from KSA is the primary development platform for VR.  This mod also contains IVAs for the mk1 cockpits and the mk1 lander can, but they are not well-tested.
+* https://github.com/DemonEin/DE_IVAExtension/releases/download/v1.0.2/DE_IVAExtension_1.0.2.zip - this mod contains IVAs for all vanilla command pods and cockpits.  KerbalVR supports them, but they are lacking many features you may want when playing in VR.
+* You can install both of these if you also install [Reviva](https://spacedock.info/mod/2990/Reviva) which allows switching between IVAs for the same part.  Note that if Reviva is installed, you must actively choose which IVA to use or else you'll get the stock default.
 
 ## Optional, but useful:
 
@@ -24,8 +29,8 @@ At this point you should launch the game and verify that you can use the IVA in 
 
 # 3. Install VR Mod
 
-1. Download this zip file: https://github.com/JonnyOThan/Kerbal-VR/releases/download/v0.2.0/KerbalVR-0.2.0.zip
-2. Run vrinstaller.exe and point it at your KSP install.  This will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).
+1. Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases
+2. Run vrinstaller.exe and point it at your KSP install.  This will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).  Note that when KerbalVR is installed in GameData, it modifies some props in ways that make them non-functional when playing with VR disabled.  You can move or remove KerbalVR temporarily if you want to play without VR and you shouldn't have to undo the change to globalgamemanagers.
 3. Copy the GameData and KSP_x64_Data folders to your root KSP directory (they should merge with the directories that are already there).
 4. Launch the game and configure the QuickStart buttons to load up the ship that's on your launchpad.
 
