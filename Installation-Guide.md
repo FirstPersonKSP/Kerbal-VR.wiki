@@ -2,6 +2,8 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 # 1. Install Dependencies
 
+## Automatic Installation
+
 Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
 
 The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  You probably want to undo this after installation is complete.  
@@ -16,13 +18,13 @@ The zip file contains a .ckan file which you can use to get all the dependencies
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases/download/0.1.10.17/ClickThroughBlocker-1.12.0-0.1.10.17.zip
 * https://spacedock.info/mod/110/QuickStart - Since the VR mod does not support any kind of UI, this mod is useful for getting you directly into the last ship you flew.
 
-## Optional, but useful:
+### Optional, but useful:
 
 * https://github.com/linuxgurugamer/VesselViewer/releases/download/0.8.8.6/VesselView-1.12.0-0.8.8.6.zip
 
 ** NOTE: This mod contains a JSI folder which you MUST merge with the one from RasterPropMonitor.  They are two separate mods in the same directory!  Also, you should delete the MiniAVC.dll file inside the JSI directory that comes with this mod - it's out of date.
 
-## Choose an IVA Pack:
+### Choose an IVA Pack:
 
 * https://github.com/JonnyOThan/KSA-IVA-Upgrade/releases - the mk1pod from KSA is the primary development platform for VR.  This mod also contains IVAs for the mk1 cockpits and the mk1 lander can, but they are not well-tested.
 * https://github.com/DemonEin/DE_IVAExtension/releases/download/v1.0.2/DE_IVAExtension_1.0.2.zip - this mod contains IVAs for all vanilla command pods and cockpits.  KerbalVR supports them, but they are lacking many features you may want when playing in VR.
