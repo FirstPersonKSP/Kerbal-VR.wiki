@@ -6,7 +6,7 @@ Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-
 
 ## Automatic Installation
 
-The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  You probably want to undo this after installation is complete.  
+The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).
 
 ## Manual installation
 
