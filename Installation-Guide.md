@@ -4,9 +4,9 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
 
-The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  You probably want to undo this after installation is complete.
+The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  You probably want to undo this after installation is complete.  
 
-Alternatively, manually install the following mods:
+## Manual installation
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
