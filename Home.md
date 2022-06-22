@@ -5,6 +5,7 @@ This mod is still in very early development.  The primary focus is on flying a s
 Please join the discord for updates and discussion: https://discord.gg/vBDzZAq3AF
 
 Demo flight to orbit and back: https://www.twitch.tv/videos/1313229804
+Demo mun landing and return: https://www.twitch.tv/videos/1510695670
 
 Installation Guide (Start Here): https://github.com/JonnyOThan/Kerbal-VR/wiki/Installation-Guide
 
