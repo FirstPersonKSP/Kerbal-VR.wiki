@@ -6,7 +6,7 @@ To move switches, extend your index finger and move the switch up or down.  Movi
 
 Some switches and buttons have covers; in order to move or press them you must fully open the cover by lifting it with your index finger.
 
-Some cockpits have twistable knobs.  To turn these, activate the "thumb" and "index" actions (B and Trigger on quest 2) and turn your hand.
+Some cockpits have twistable knobs.  To turn these, activate the "pinch thumb" and "pinch index" actions (B and Trigger on quest 2) and turn your hand.
 
 To control throttle, use the grip button on your controller to grab the throttle lever (usually attached to the left side of the seat) and push it forward.
 
