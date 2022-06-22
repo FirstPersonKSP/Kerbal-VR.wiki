@@ -12,4 +12,6 @@ To control throttle, use the grip button on your controller to grab the throttle
 
 To control roll/pitch/yaw, use the grip button on your controller and grab the flightstick (usually attached to the right side of the seat) and turn it.  Note that you can turn it in all 3 axes - use twist for roll.
 
+To control the RCS translation knobs, use the grip button and push it around.
+
 If you find something that doesn't work or have a feature request, please report it on the [Issues Tab](https://github.com/JonnyOThan/Kerbal-VR/issues) after making sure it hasn't already been reported.
