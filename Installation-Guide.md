@@ -14,6 +14,8 @@ The zip file contains a .ckan file which you can use to get all the dependencies
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
 * https://spacedock.info/mod/1204/ASET%20Props
 * https://spacedock.info/mod/1213/ASET%20Avionics
+* https://github.com/KSPModdingLibs/HarmonyKSP/releases
+* https://github.com/linuxgurugamer/Through-The-Eyes/releases
 * https://github.com/linuxgurugamer/ToolbarControl/releases/download/0.1.9.6/ToolbarControl-1.12.0-0.1.9.6.zip
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases/download/0.1.10.17/ClickThroughBlocker-1.12.0-0.1.10.17.zip
 * https://spacedock.info/mod/110/QuickStart - Since the VR mod does not support any kind of UI, this mod is useful for getting you directly into the last ship you flew.
