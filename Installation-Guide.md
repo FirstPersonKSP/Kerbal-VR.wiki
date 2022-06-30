@@ -10,7 +10,7 @@ The mk1pod from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php
 
 ## Automatic Installation
 
-The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtensions and Reviva are listed as suggestions.  Read the [notes on IVA selection](#a-note-on-iva-selection) above before deciding what to install.
+The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtension and Reviva are listed as suggestions.  Read the [notes on IVA selection](#a-note-on-iva-selection) above before deciding what to install.
 
 After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
