@@ -4,9 +4,15 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
 
+## A note on IVA selection
+
+The mk1pod from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) is the primary development platform for VR.  It will give you the richest VR experience since it was designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  However note that with Reviva you must actively select the IVA to use, or else you will just get the stock default.
+
 ## Automatic Installation
 
-The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).
+The zip file contains a .ckan file which you can use to get all the dependencies.  Edit the compatible game versions in CKAN to include KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtensions and Reviva are listed as suggestions.  Read the notes on IVA selection above before deciding what to install.
+
+After installing the dependencies with CKAN, continue with Step 3.
 
 ## Manual installation
 
@@ -28,9 +34,7 @@ The zip file contains a .ckan file which you can use to get all the dependencies
 
 ### Choose an IVA Pack:
 
-* https://github.com/JonnyOThan/KSA-IVA-Upgrade/releases - the mk1pod from KSA is the primary development platform for VR.  This mod also contains IVAs for the mk1 cockpits and the mk1 lander can, but they are not well-tested.
-* https://github.com/DemonEin/DE_IVAExtension/releases/download/v1.0.2/DE_IVAExtension_1.0.2.zip - this mod contains IVAs for all vanilla command pods and cockpits.  KerbalVR supports them, but they are lacking many features you may want when playing in VR.
-* You can install both of these if you also install [Reviva](https://spacedock.info/mod/2990/Reviva) which allows switching between IVAs for the same part.  Note that if Reviva is installed, you must actively choose which IVA to use or else you'll get the stock default.
+Read the notes on IVA selection above and install either KSA IVA Upgrade or DE_IVAExtension (or both and Reviva).
 
 # 2. Verify
 
