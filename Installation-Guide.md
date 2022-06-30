@@ -34,7 +34,7 @@ The zip file contains a .ckan file which you can use to get all the dependencies
 
 # 2. Verify
 
-At this point you should launch the game and verify that you can use the IVA in the mk1pod and mk1 lander can (other cockpits may not be supported yet).  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
+At this point you should launch the game and verify that you can use the IVA in the mk1pod.  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
 
 # 3. Install VR Mod
 
