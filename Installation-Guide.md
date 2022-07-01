@@ -30,7 +30,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
 ### Optional, but useful:
 
-* https://github.com/linuxgurugamer/VesselViewer/releases/download/0.8.8.6/VesselView-1.12.0-0.8.8.6.zip
+* https://github.com/linuxgurugamer/VesselViewer/releases
 
 ** NOTE: This mod contains a JSI folder which you MUST merge with the one from RasterPropMonitor.  They are two separate mods in the same directory!  Also, you should delete the MiniAVC.dll file inside the JSI directory that comes with this mod - it's out of date.
 
