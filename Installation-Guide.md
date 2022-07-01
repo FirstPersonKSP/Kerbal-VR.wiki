@@ -1,3 +1,5 @@
+This mod is still in very early development. The primary focus is on flying a ship in IVA, and as such no other scenes are supported: map mode, VAB, any kind of UI interaction, etc. Keeping that in mind, you are welcome to try it out and report any issues or feedback.
+
 This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
 
 # 1. Install Dependencies
