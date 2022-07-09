@@ -12,11 +12,23 @@ Some cockpits have twistable knobs.  To turn these, activate the "pinch thumb" a
 
 To control throttle, use the grip button on your controller to grab the throttle lever (usually attached to the left side of the seat) and push it forward.
 
-To control roll/pitch/yaw, use the grip button on your controller and grab the flightstick (usually attached to the right side of the seat) and turn it.  Note that you can turn it in all 3 axes - use twist for roll.
+To control roll/pitch/yaw, use the grip button on your controller and grab the flightstick (usually attached to the right side of the seat) and turn it.  Note that you can turn it in all 3 axes.  Rocket command pods will default to using twist for roll and tilt left/right for yaw, while plane cockpits will use twist for yaw and tilt for roll.  You can swap the stick between these two modes by clicking the thumbstick while holding the flightstick.
 
 To control the RCS translation knobs, use the grip button and push it around.
 
+To go EVA: find the hatch lever, use the grip button on the controller, and turn it.
+
 # EVA Mode
+
+## Ladders
+
+When you enter EVA mode, you will likely be holding on to a ladder.  To let go, use the grip button in the area of the ladder and release it.
+
+To move up or down on the ladders, use the left thumbstick or the left/right trigger buttons.
+
+To grab a ladder, use the grip button in the area of the ladder.  You must hold it as long as you want to stay on the ladder.
+
+To board the pod, grab the hatch lever/wheel/handle and move it.
 
 ## Ground
 
@@ -25,6 +37,7 @@ To control the RCS translation knobs, use the grip button and push it around.
 * Right lower face button: Jump
 * Left lower face button: toggle RCS
 * Left upper face button: toggle light
+* Click left thumbstick: sprint
 
 ## Jetpack
 
@@ -33,8 +46,8 @@ To control the RCS translation knobs, use the grip button and push it around.
 * Triggers: Vertical movement
 * Left lower face button: toggle RCS
 * Left upper face button: toggle light
-
-Note there is not currently a way to grab or release ladders or board the ship - you'll need to use the keyboard for that.
+* Click left thumbstick: toggle precision mode (scales down translation movements)
+* Click right thumbstick: toggle roll/yaw on horizontal axis
 
 # Reporting Issues
 
