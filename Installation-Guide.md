@@ -38,7 +38,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
 ### Choose an IVA Pack:
 
-Read the [notes on IVA selection](#a-note-on-iva-selection) above and install either KSA IVA Upgrade or DE_IVAExtension (or both and Reviva).
+Read the [notes on IVA selection](#a-note-on-iva-selection) above and install either [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) or [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) (or both and [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/)).
 
 # 2. Verify
 
