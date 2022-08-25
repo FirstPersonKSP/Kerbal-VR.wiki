@@ -1,5 +1,9 @@
 See the installation guide: https://github.com/JonnyOThan/Kerbal-VR/wiki/Installation-Guide
 
+# VR Activation
+
+The headset will activate whenever you enter the flight scene, and deactivate when you open the map or leave the flight scene. You can toggle VR in flight by pressing alt-v which should allow you to use the mouse to click on things if necessary.
+
 # IVA Mode
 
 To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.
