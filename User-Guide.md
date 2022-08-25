@@ -16,6 +16,8 @@ To control roll/pitch/yaw, use the grip button on your controller and grab the f
 
 To control the RCS translation knobs, use the grip button and push it around.
 
+You can move to an empty seat or swap control to a different kerbal by putting your hand in the middle of the seat (where the Kerbal's torso would be) and pulling the grip trigger.
+
 To go EVA: find the hatch lever, use the grip button on the controller, and turn it.
 
 # EVA Mode
@@ -48,6 +50,12 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 * Left upper face button: toggle light
 * Click left thumbstick: toggle precision mode (scales down translation movements)
 * Click right thumbstick: toggle roll/yaw on horizontal axis
+
+## Command Seat
+
+* Use the grip button on the seat to enter it
+* Move the flightstick and throttle just like in IVA
+* Press jump to exit the seat
 
 # Reporting Issues
 
