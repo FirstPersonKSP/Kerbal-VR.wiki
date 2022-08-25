@@ -4,6 +4,10 @@ Note the native dependencies for KerbalVR are only built for windows currently -
 
 This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
 
+Note that KerbalVR *will not* work with visual mods that mess with the game cameras.  This includes scatterer and TUFX.  Other mods may or may not work, but they're not officially supported yet.
+
+Note that KerbalVR *does not* currently work with MAS (MoarDV Avionics Systems).  If you have MAS installed, it will modify many of the prop setups that KerbalVR needs to function.  Don't install it.
+
 # 1. Install Dependencies
 
 Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
