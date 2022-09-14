@@ -22,6 +22,8 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
 ## Manual installation
 
+### Dependencies
+
 * https://github.com/JonnyOThan/RasterPropMonitor/releases
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
 * https://spacedock.info/mod/1204/ASET%20Props
