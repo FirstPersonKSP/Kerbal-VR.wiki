@@ -1,10 +1,8 @@
-This mod is still in very early development. The primary focus is on flying a ship in IVA, and as such no other scenes are supported: map mode, VAB, any kind of UI interaction, etc. Keeping that in mind, you are welcome to try it out and report any issues or feedback.
+This mod is still in very early development. The primary focus is on flying a ship in IVA and moving around in EVA. As such no other scenes are supported: map mode, VAB, any kind of UI interaction, etc. Keeping that in mind, you are welcome to try it out and report any issues or feedback.
 
 Note the native dependencies for KerbalVR are only built for windows currently - if you are a linux or mac user please get in touch!
 
 This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
-
-Note that KerbalVR *will not* work with visual mods that mess with the game cameras.  This includes scatterer and TUFX.  Other mods may or may not work, but they're not officially supported yet.
 
 Note that KerbalVR *does not* currently work with MAS (MoarDV Avionics Systems).  If you have MAS installed, it will modify many of the prop setups that KerbalVR needs to function.  Don't install it.
 
@@ -14,7 +12,7 @@ Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-
 
 ## A note on IVA selection
 
-The mk1pod from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) is the primary development platform for VR.  It will give you the richest VR experience since it was designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default.
+The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) are the primary development platform for VR.  They will give you the richest VR experience since they were designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  _**Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default**_.
 
 ## Automatic Installation
 
@@ -57,5 +55,14 @@ At this point you should launch the game and verify that you can use the IVA in 
 # 4. Upgrades
 
 If you already have KerbalVR and you're just upgrading to a newer version, you don't need to repeat all the steps above (but double check for any new dependencies).  Be sure to delete the old KerbalVR directory in GameData and then install the new one.
+
+# 5. Visual Mods
+
+KerbalVR is now compatible with the following visual mods, with the given requirements:
+
+* Parallax
+* TUFX version 1.0.5 and later
+* EnvironmentalVisualEnhancements version 1.11.7.1 and later
+* Scatterer.  After installing the latest version of scatterer, you must copy the `Scatterer` folder from the `Optional Mods` directory in the KerbalVR release zip over your `Scatterer` folder in `GameData`.  This will replace the scatterer.dll to make it compatible with VR.
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
