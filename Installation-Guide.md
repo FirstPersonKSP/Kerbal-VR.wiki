@@ -44,13 +44,13 @@ Read the [notes on IVA selection](#a-note-on-iva-selection) above and install ei
 
 # 2. Verify
 
-At this point you should launch the game and verify that you can use the IVA in the mk1pod.  If you can't, you installed something wrong and there's no point in continuing until you fix it.  Leave a ship on the launchpad and exit the game.
+At this point you should launch the game and verify that you can use the IVA in the mk1pod.  If you can't, you installed something wrong and there's no point in continuing until you fix it.
 
 # 3. Install VR Mod
 
 1. Run vrinstaller.exe and point it at your KSP install directory (where the game executable is).  If it ran correctly, you should see some messages that say "SUCCESS."  This program will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).  Note that when KerbalVR is installed in GameData, it modifies some props in ways that make them non-functional when playing with VR disabled.  You can move or remove KerbalVR temporarily if you want to play without VR and you shouldn't have to undo the change to globalgamemanagers.
-2. Copy the GameData _**and KSP_x64_Data**_ folders to your root KSP directory (they should merge with the directories that are already there).
-3. Launch the game and configure the QuickStart buttons to load up the ship that's on your launchpad.
+2. Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory (they should merge with the directories that are already there).
+3. Launch the game.  Note that VR will not activate until you reach the flight scene.  When in the flight scene, you can press alt-V to toggle VR mode.
 
 # 4. Upgrades
 
@@ -64,5 +64,9 @@ KerbalVR is now compatible with the following visual mods, with the given requir
 * TUFX version 1.0.5 and later
 * EnvironmentalVisualEnhancements version 1.11.7.1 and later
 * Scatterer.  After installing the latest version of scatterer, you must copy the `Scatterer` folder from the `Optional Mods` directory in the KerbalVR release zip over your `Scatterer` folder in `GameData`.  This will replace the scatterer.dll to make it compatible with VR.
+
+Other visual mods are untested; use them at your own risk.
+
+# 6. How to Fly
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
