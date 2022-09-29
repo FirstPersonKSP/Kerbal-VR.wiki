@@ -6,6 +6,10 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 Note that KerbalVR *does not* currently work with MAS (MoarDV Avionics Systems).  If you have MAS installed, it will modify many of the prop setups that KerbalVR needs to function.  Don't install it.
 
+# 0. Upgrading from a previous install
+
+If you already have KerbalVR and you're just upgrading to a newer version, you don't need to follow this entire guide.  Read the release notes carefully for any new dependencies or files to install.  Then delete your old KerbalVR folder and replace it with the new one.
+
 # 1. Install Dependencies
 
 Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
@@ -57,11 +61,7 @@ This program will modify the globalgamemanagers file to enable native unity VR s
 2. Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory. They should merge with the directories that are already there.
 3. Launch the game.  Note that VR will not activate until you reach the flight scene.  When in the flight scene, you can press alt-V to toggle VR mode.
 
-# 4. Upgrades
-
-If you already have KerbalVR and you're just upgrading to a newer version, you don't need to repeat all the steps above (but double check for any new dependencies).  Be sure to delete the old KerbalVR directory in GameData and then install the new one.
-
-# 5. Visual Mods
+# 4. Visual Mods
 
 KerbalVR is now compatible with the following visual mods, with the given requirements:
 
@@ -72,6 +72,6 @@ KerbalVR is now compatible with the following visual mods, with the given requir
 
 Other visual mods are untested; use them at your own risk.
 
-# 6. How to Fly
+# 5. How to Fly
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
