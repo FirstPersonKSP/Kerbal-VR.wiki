@@ -6,9 +6,15 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 Note that KerbalVR *does not* currently work with MAS (MoarDV Avionics Systems).  If you have MAS installed, it will modify many of the prop setups that KerbalVR needs to function.  Don't install it.
 
-# 0. Upgrading from a previous install
+# Upgrading from a previous install
 
 If you already have KerbalVR and you're just upgrading to a newer version, you don't need to follow this entire guide.  Read the release notes carefully for any new dependencies or files to install.  Then delete your old KerbalVR folder and replace it with the new one.
+
+# Supported Platforms
+
+KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.
+
+You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  However not many things in KerbalVR use it yet.
 
 # 1. Install Dependencies
 
