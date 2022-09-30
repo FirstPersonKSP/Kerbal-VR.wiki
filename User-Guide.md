@@ -63,7 +63,6 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 * Right thumbstick: Yaw/Pitch
 * Triggers: Vertical movement
 * Left lower face button: toggle RCS
-* Left upper face button: toggle light
 * Click left thumbstick: toggle precision mode (scales down translation movements)
 * Click right thumbstick: toggle roll/yaw on horizontal axis
 
