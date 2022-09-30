@@ -2,7 +2,7 @@ See the installation guide: https://github.com/JonnyOThan/Kerbal-VR/wiki/Install
 
 # VR Activation
 
-The headset will activate whenever you enter the flight scene, and deactivate when you open the map or leave the flight scene. You can toggle VR in flight by pressing alt-v which should allow you to use the mouse to click on things if necessary.
+The headset will activate whenever you enter the flight scene, and deactivate when you open the map or leave the flight scene. You can toggle VR in flight by pressing alt-v which should allow you to use the mouse to click on things if necessary.  If alt-v doesn't work, make sure that the V key is bound to "Camera Next" in the main menu settings.
 
 # IVA Mode
 
@@ -28,6 +28,16 @@ The mk2LanderCan from KSA IVA Upgrade has a steering yoke on the left seat.  Rot
 
 # EVA Mode
 
+## Part Action Windows
+
+Hold the RightClick button (B or Y on quest 2) on either controller. This opens the PAW for your kerbal, and activates a laser on the other hand. Aim the laser at a part you want to interact with and press the RightClick action on that controller to select it. To interact with the PAW, tap it with your fingertip.
+
+Toggling the suit lights is accessible in the PAW.
+
+Deployable science and other parts can be placed through the PAW.  Press the jump button to deploy it.  There is no cancel button.
+
+You can switch between kerbals on EVA by activating the grip action on their torso (just like IVA) or selecting them with the PAW and tapping "SwitchTo."
+
 ## Ladders
 
 When you enter EVA mode, you will likely be holding on to a ladder.  To let go, use the grip button in the area of the ladder and release it, or press the jump button.
@@ -45,7 +55,6 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 * Right lower face button: Jump
 * Right upper face button: plant a flag
 * Left lower face button: toggle RCS
-* Left upper face button: toggle light
 * Click left thumbstick: sprint
 
 ## Jetpack
@@ -63,6 +72,20 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 * Use the grip button on the seat to enter it
 * Move the flightstick and throttle just like in IVA
 * Press jump to exit the seat
+
+## Parachutes
+
+Deploy the parachute through the PAW, and use either thumbstick to steer.
+
+# Hands Configuration
+
+By default, KerbalVR will use kerbal hands and gloves.  You can install `VR_human_hands.cfg` from the Optional Mods folder to use human hands instead.
+
+By default, KerbalVR will assume you are holding controllers and set the finger curls accordingly.  If you want the hand to open fully (or maybe your controllers can't detect when the fingers are touching the buttons), you can install `VR_fullmotion.cfg` from the Optional Mods folder.
+
+# Hand Tracking
+
+KerbalVR supports hand tracking (playing without controllers) through Virtual Desktop and ALVR.  ALVR supports individual finger tracking while Virtual Desktop does not.  Moving in EVA is not supported with hand tracking, but flying the ship in IVA should work pretty well.  When using an input mode that supports full finger tracking (e.g. ALVR), the pinch action is activated whenever the index and thumb fingertips are close together. The pinch gesture also activates the PAW/laser system when in EVA or external view.
 
 # Reporting Issues
 
