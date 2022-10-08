@@ -35,11 +35,11 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 ### Dependencies
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases
-* https://ksp.sarbian.com/jenkins/job/ModuleManager/161/artifact/ModuleManager-4.2.1.zip
+* https://ksp.sarbian.com/jenkins/job/ModuleManager/162/artifact/ModuleManager-4.2.2.zip
 * https://spacedock.info/mod/1204/ASET%20Props
 * https://spacedock.info/mod/1213/ASET%20Avionics
 * https://github.com/KSPModdingLibs/HarmonyKSP/releases
-* https://github.com/linuxgurugamer/Through-The-Eyes/releases (NOTE 2.0.4 or later is required)
+* https://github.com/linuxgurugamer/Through-The-Eyes/releases (NOTE 2.0.4 must be used - not the latest version)
 * https://github.com/linuxgurugamer/ToolbarControl/releases
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases
 
