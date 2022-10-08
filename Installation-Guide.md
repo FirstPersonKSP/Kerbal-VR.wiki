@@ -39,7 +39,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 * https://spacedock.info/mod/1204/ASET%20Props
 * https://spacedock.info/mod/1213/ASET%20Avionics
 * https://github.com/KSPModdingLibs/HarmonyKSP/releases
-* https://github.com/linuxgurugamer/Through-The-Eyes/releases (NOTE 2.0.4 must be used - not the latest version)
+* https://github.com/linuxgurugamer/Through-The-Eyes/releases/tag/2.0.4 (NOTE 2.0.4 must be used - not the latest version)
 * https://github.com/linuxgurugamer/ToolbarControl/releases
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases
 
