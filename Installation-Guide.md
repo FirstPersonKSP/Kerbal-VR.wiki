@@ -4,8 +4,6 @@ Note the native dependencies for KerbalVR are only built for windows currently -
 
 This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3.
 
-Note that KerbalVR *does not* currently work with MAS (MoarDV Avionics Systems).  If you have MAS installed, it will modify many of the prop setups that KerbalVR needs to function.  Don't install it.
-
 # Upgrading from a previous install
 
 If you already have KerbalVR and you're just upgrading to a newer version, you don't need to follow this entire guide.  Read the release notes carefully for any new dependencies or files to install.  Then delete your old KerbalVR folder and replace it with the new one.
@@ -24,6 +22,14 @@ Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-
 
 The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) are the primary development platform for VR.  They will give you the richest VR experience since they were designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  _**Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default**_.
 
+## MAS vs RPM
+
+[MOARdV's Avionics Systems](https://github.com/MOARdV/AvionicsSystems/releases) and [RasterPropMonitor](https://forum.kerbalspaceprogram.com/index.php?/topic/190737-18x-112x-rasterpropmonitor-adopted/) are two systems that drive all the interactivity in IVAs.  RasterPropMonitor (RPM) is older and has a wider range of support.  MOARdV's Avionics Systems (MAS) is newer and doesn't have as many IVAs built on it.  KerbalVR primarily supports RPM, but as of version 0.8.1 will also work with MAS.  You can install both RPM and MAS and they should work together, but at higher performance cost.  You can also install MAS alone and enable the ASET-to-MAS upgrade patch that will attempt to convert most ASET-based props to the MAS system.  This should allow most ASET-based IVAs to work in MAS.
+
+_**If you have MAS installed you must install `KerbalVR-MAS.dll` from the `Optional Mods` folder into the `GameData\KerbalVR\Plugins` folder.**_
+
+If you find props that don't work in VR please make a note of which IVA you're using, which system (RPM or MAS), and report it on the discord or issues tab.
+
 ## Automatic Installation
 
 The zip file contains a .ckan file which you can use to get all the dependencies.  (CKAN is a mod manager, you can get it here: https://github.com/KSP-CKAN/CKAN/releases).  In CKAN, go to `Settings -> Compatible Game Versions` and check the boxes for KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  Then go to `File -> Install from .ckan` and select the `KerbalVR-dependencies.ckan` file.  You will then be presented with some options about what to install.  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtension and Reviva are listed as suggestions.  Read the [notes on IVA selection](#a-note-on-iva-selection) above before deciding what to install.
@@ -39,7 +45,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 * https://spacedock.info/mod/1204/ASET%20Props
 * https://spacedock.info/mod/1213/ASET%20Avionics
 * https://github.com/KSPModdingLibs/HarmonyKSP/releases
-* https://github.com/linuxgurugamer/Through-The-Eyes/releases/tag/2.0.4 (NOTE 2.0.4 must be used - not the latest version)
+* https://github.com/linuxgurugamer/Through-The-Eyes/releases
 * https://github.com/linuxgurugamer/ToolbarControl/releases
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases
 
@@ -69,7 +75,7 @@ This program will modify the globalgamemanagers file to enable native unity VR s
 
 # 4. Visual Mods
 
-KerbalVR is now compatible with the following visual mods, with the given requirements:
+KerbalVR is compatible with the following visual mods, with the given requirements:
 
 * Parallax
 * TUFX version 1.0.5 and later
