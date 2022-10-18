@@ -88,4 +88,4 @@ KerbalVR supports hand tracking (playing without controllers) through Virtual De
 
 # Reporting Issues
 
-If you find something that doesn't work or have a feature request, please report it on the [Issues Tab](https://github.com/JonnyOThan/Kerbal-VR/issues) after making sure it hasn't already been reported.
+If you find something that doesn't work or have a feature request, please report it on [Discord](https://discord.gg/vHWcKdUG) or the [Issues Tab](https://github.com/JonnyOThan/Kerbal-VR/issues) after making sure it hasn't already been reported.
