@@ -53,7 +53,6 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 * Left Thumbstick: Move
 * Right Thumbstick: Turn (turning in place is currently bugged, but it should work if you move & turn)
 * Right lower face button: Jump
-* Right upper face button: plant a flag
 * Left lower face button: toggle RCS
 * Click left thumbstick: sprint
 
