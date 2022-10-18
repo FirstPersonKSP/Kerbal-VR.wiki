@@ -86,7 +86,7 @@ Other visual mods are untested; use them at your own risk.
 
 # 5. Running the game
 
-Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc).  Make sure SteamVR is *closed*.  Launch KSP like you normally would.  SteamVR should launch itself.  If it doesn't, something probably isn't installed correctly.
+Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc).  Make sure SteamVR is *closed*.  Launch KSP like you normally would.  SteamVR should launch itself.  If it doesn't, something probably isn't installed correctly.  (Note: after you've got KerbalVR running successfully, you don't have to close SteamVR to launch KSP.  This is just a diagnostic step to make sure things are working).
 
 The install checker will run during loading; if you see a KerbalVR dialog box, follow its instructions.
 
