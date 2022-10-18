@@ -71,7 +71,6 @@ If it ran correctly, you should see some messages that say "SUCCESS:"  \
 ![image](https://user-images.githubusercontent.com/9804078/192590288-4cc9e810-5376-4cc7-ba42-b37b189f17aa.png) \
 This program will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).  Note that when KerbalVR is installed in GameData, it modifies some props in ways that make them non-functional when playing with VR disabled.  You can move or remove KerbalVR temporarily if you want to play without VR and you shouldn't have to undo the change to globalgamemanagers.
 2. Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory. They should merge with the directories that are already there.
-3. Launch the game.  Note that VR will not activate until you reach the flight scene.  When in the flight scene, you can press alt-V to toggle VR mode.
 
 # 4. Visual Mods
 
@@ -84,6 +83,14 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 
 Other visual mods are untested; use them at your own risk.
 
-# 5. How to Fly
+# 5. Running the game
+
+Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc).  Make sure SteamVR is *closed*.  Launch KSP like you normally would.  SteamVR should launch itself.  If it doesn't, something probably isn't installed correctly.
+
+The install checker will run during loading; if you see a KerbalVR dialog box, follow its instructions.
+
+When you get to the main menu, you should see VR headsets on the kerbals.  If you don't, something isn't installed correctly.  Load into your game like normal.  Once you get to the flight scene (actually controlling a ship), press alt-V to activate VR mode.
+
+# 6. How to Fly
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
