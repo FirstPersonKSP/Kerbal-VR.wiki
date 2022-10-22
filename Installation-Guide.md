@@ -77,6 +77,7 @@ This program will modify the globalgamemanagers file to enable native unity VR s
 KerbalVR is compatible with the following visual mods, with the given requirements:
 
 * Parallax
+* Waterfall
 * TUFX version 1.0.5 and later
 * EnvironmentalVisualEnhancements version 1.11.7.1 and later
 * Scatterer.  After installing the latest version of scatterer, you must copy the `Scatterer` folder from the `Optional Mods` directory in the KerbalVR release zip over your `Scatterer` folder in `GameData`.  This will replace the scatterer.dll to make it compatible with VR.
