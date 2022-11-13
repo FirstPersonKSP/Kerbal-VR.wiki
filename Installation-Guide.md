@@ -82,7 +82,9 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 * Waterfall
 * TUFX version 1.0.5 and later
 * EnvironmentalVisualEnhancements version 1.11.7.1 and later
-* Scatterer.  After installing the latest version of scatterer, you must copy the `Scatterer` folder from the `Optional Mods` directory in the KerbalVR release zip over your `Scatterer` folder in `GameData`.  This will replace the scatterer.dll to make it compatible with VR.
+* Scatterer.  After installing the latest version of scatterer, you must copy the `Scatterer` folder from the `Optional Mods` directory in the KerbalVR release zip over your `Scatterer` folder in `GameData`.  This will replace the scatterer.dll to make it compatible with VR: 
+![image](https://user-images.githubusercontent.com/9804078/201521975-3f9eda84-aa6d-4019-ae17-fbcb4b5592f4.png)
+
 * Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
 
 Other visual mods are untested; use them at your own risk.
