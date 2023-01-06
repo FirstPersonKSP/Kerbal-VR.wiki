@@ -16,17 +16,32 @@ Some switches and buttons have covers; in order to move or press them you must f
 
 Some cockpits have twistable knobs.  To turn these, activate the "pinch thumb" and "pinch index" actions (B and Trigger on quest 2) and turn your hand.  If you're not using the Oculus Quest 2, you might need to set up custom bindings for these buttons.
 
+A few cockpits have a lever (gear, flaps, etc) that needs to be pinched and moved up or down.
+
 To control throttle, use the grip button on your controller to grab the throttle lever (usually attached to the left side of the seat) and push it forward.
 
 To control roll/pitch/yaw, use the grip button on your controller and grab the flightstick (usually attached to the right side of the seat) and turn it.  Note that you can turn it in all 3 axes.  Rocket command pods will default to using twist for roll and tilt left/right for yaw, while plane cockpits will use twist for yaw and tilt for roll.  You can swap the stick between these two modes by clicking the thumbstick while holding the flightstick.
 
 To control the RCS translation knobs, use the grip button and push it around.
 
-You can move to an empty seat or swap control to a different kerbal by putting your hand in the middle of the seat (where the Kerbal's torso would be) and pulling the grip button.
+You can move to an empty seat or swap control to a different kerbal by putting your hand in the middle of the seat (where the Kerbal's torso would be) and pressing the `SeatInteraction` action - the lower face button by default.
 
 To go EVA: find the hatch lever, use the grip button on the controller, and turn it.
 
 The mk2LanderCan from KSA IVA Upgrade has a steering yoke on the left seat.  Rotate it to steer rover wheels, and push it forwards or back to control the wheel throttle.
+
+# FreeIVA
+
+KerbalVR now supports FreeIVA, which allows you to get out of your seat and move around the ship.
+
+To unbuckle, press the harness release button on your chest or by your side with your fingertip.  If it's an airliner-style buckle, use the grip button to lift the lever.  You can also press the `SeatInteract` action.  To get into an empty seat, interact with its harness button or lever in the same way.
+
+* Left Thumbstick: Move
+* Right Thumbstick: Turn
+* Right lower face button: Jump
+* Click left thumbstick: toggle crouch
+* Click right thumbstick: toggle roll/yaw on horizontal axis
+* Triggers: Vertical movement (ladders or zero-g only)
 
 # EVA Mode
 
