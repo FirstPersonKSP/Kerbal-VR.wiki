@@ -48,6 +48,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 * https://github.com/linuxgurugamer/Through-The-Eyes/releases
 * https://github.com/linuxgurugamer/ToolbarControl/releases
 * https://github.com/linuxgurugamer/ClickThroughBlocker/releases
+* https://github.com/pizzaoverhead/FreeIva/releases
 
 ### Optional, but useful:
 
