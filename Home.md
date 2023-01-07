@@ -5,6 +5,9 @@ Installation Guide (Start Here): https://github.com/JonnyOThan/Kerbal-VR/wiki/In
 How to fly: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
 
 Please join the discord for updates and discussion: https://discord.gg/vBDzZAq3AF
+[![](https://user-images.githubusercontent.com/9804078/211163127-783ed8bd-726d-4e4c-b996-6e68328a7c2b.png)](https://www.youtube.com/watch?v=iRBAXRv4xvM)
+
+Additional footage: https://www.youtube.com/watch?v=SB7VMi_yP00
 
 Demo flight to orbit and back: https://www.twitch.tv/videos/1313229804
 
