@@ -5,6 +5,7 @@ If it's close to 100%, you are likely GPU-bound and you should remove visual mod
 
 If the GPU load isn't close to 100, then you're likely CPU-bound.  Some things you can try:
 
+* Make sure “legacy reprojection mode” is turned off in SteamVR settings
 * Open the settings.cfg file in the ksp directory and change `PHYSICS_FRAME_DT_LIMIT` to 0.02
 * If you are using VesselViewer, change the latency mode to high or obscene by going to Other Configuration on the MFD
 * Install [KSP Community Fixes](https://forum.kerbalspaceprogram.com/index.php?/topic/204002-18-112-kspcommunityfixes-bugfixes-and-qol-tweaks/)
