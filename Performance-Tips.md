@@ -1,4 +1,4 @@
-First, determine whether you are GPU-bound or CPU-bound.  Open the windows task manager and look at the GPU load level: 
+First, determine whether you are GPU-bound or CPU-bound.  Open the windows task manager and look at the GPU load level while VR is active: 
 ![image](https://user-images.githubusercontent.com/9804078/211315387-699a8361-ed77-4817-b141-0fd7f4a2dae3.png)
 
 If it's close to 100%, you are likely GPU-bound and you should remove visual mods and turn down graphics settings.
