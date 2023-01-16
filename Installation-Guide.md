@@ -2,7 +2,7 @@ This mod is still in very early development. The primary focus is on flying a sh
 
 Note the native dependencies for KerbalVR are only built for windows currently - if you are a linux or mac user please get in touch!
 
-This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3 or 1.12.4.
+This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3 or later.
 
 # Upgrading from a previous install
 
