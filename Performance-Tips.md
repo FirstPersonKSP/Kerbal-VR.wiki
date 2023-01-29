@@ -10,6 +10,7 @@ If the GPU load isn't close to 100, then you're likely CPU-bound.  Some things y
 * If you are using VesselViewer, change the latency mode to high or obscene by going to Other Configuration on the MFD
 * Install [KSP Community Fixes](https://forum.kerbalspaceprogram.com/index.php?/topic/204002-18-112-kspcommunityfixes-bugfixes-and-qol-tweaks/)
 * Play on a fresh save, or remove unneeded vessels and debris
+* Remove any graphics mods
 * Uninstall any non-essential mods.  The following are known to have a significant cpu performance impact:
     * FAR
     * RocketSoundEnhancement
