@@ -62,18 +62,20 @@ Read the [notes on IVA selection](#a-note-on-iva-selection) above and install ei
 
 At this point you should launch the game and verify that you can use the IVA in the mk1pod.  If you can't, you installed something wrong and there's no point in continuing until you fix it.
 
-# 3. Install VR Mod
+# 3. Enable Unity VR
 
-1. Run vrinstaller.exe and point it at your KSP install directory (where the game executable is - *not GameData*).  For a typical steam install, that might look like this: \
+Run vrinstaller.exe and point it at your KSP install directory (where the game executable is - *not GameData*).  For a typical steam install, that might look like this: \
 ![image](https://user-images.githubusercontent.com/9804078/192590095-f3d492ed-00cc-4df4-8d91-549d994fc18b.png) \
 If it ran correctly, you should see some messages that say "SUCCESS:"  \
 ![image](https://user-images.githubusercontent.com/9804078/192590288-4cc9e810-5376-4cc7-ba42-b37b189f17aa.png) \
 This program will modify the globalgamemanagers file to enable native unity VR support.  It will make a backup of the old file if you want to restore it.  You can also run ksp with `-vrmode None` on the command line to disable VR (I'd suggest making a shortcut that launches it with VR disabled).  Note that when KerbalVR is installed in GameData, it modifies some props in ways that make them non-functional when playing with VR disabled.  You can move or remove KerbalVR temporarily if you want to play without VR and you shouldn't have to undo the change to globalgamemanagers as long as you use `-vrmode None`.
-2. Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory. They should merge with the directories that are already there: 
+
+# 4. Install KerbalVR
+
+Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory. They should merge with the directories that are already there: 
 ![image](https://user-images.githubusercontent.com/9804078/201520855-33ff0195-184e-4310-81f0-ace2eb213637.png)
 
-
-# 4. Visual Mods
+# 5. Visual Mods
 
 KerbalVR is compatible with the following visual mods, with the given requirements:
 
@@ -88,7 +90,7 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 
 Other visual mods are untested; use them at your own risk.
 
-# 5. Running the game
+# 6. Running the game
 
 Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc).  Make sure SteamVR is *closed*.  Launch KSP like you normally would.  SteamVR should launch itself.  If it doesn't, something probably isn't installed correctly.  (Note: after you've got KerbalVR running successfully, you don't have to close SteamVR to launch KSP.  This is just a diagnostic step to make sure things are working).
 
@@ -96,10 +98,10 @@ The install checker will run during loading; if you see a KerbalVR dialog box, f
 
 When you get to the main menu, you should see VR headsets on the kerbals.  If you don't, something isn't installed correctly.  Load into your game like normal.  Once you get to the flight scene (actually controlling a ship), press alt-V to activate VR mode.
 
-# 6. How to Fly
+# 7. How to Fly
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
 
-# 7. Support
+# 8. Support
 
 If you run into any problems, please report them on the [Discord Server](https://discord.gg/vBDzZAq3AF) and include your [ksp.log file](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9)
