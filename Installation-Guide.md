@@ -14,10 +14,6 @@ KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - yo
 
 You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  However not many things in KerbalVR use it yet.
 
-# 1. Install Dependencies
-
-Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. Extract it to a folder on your computer, but DO NOT install it to KSP yet.
-
 ## A note on IVA selection
 
 The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) are the primary development platform for VR.  They will give you the richest VR experience since they were designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/211932-112x-de_ivaextension-adopted-aset-ivas-for-all-stock-pods/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  _**Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default**_.
@@ -27,6 +23,10 @@ The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/
 [MOARdV's Avionics Systems](https://github.com/MOARdV/AvionicsSystems/releases) and [RasterPropMonitor](https://forum.kerbalspaceprogram.com/index.php?/topic/190737-18x-112x-rasterpropmonitor-adopted/) are two systems that drive all the interactivity in IVAs.  RasterPropMonitor (RPM) is older and has a wider range of support.  MOARdV's Avionics Systems (MAS) is newer and doesn't have as many IVAs built on it.  KerbalVR primarily supports RPM, but as of version 0.8.1 will also work with MAS.  You can install both RPM and MAS and they should work together, but at higher performance cost.  You can also install MAS alone and enable the ASET-to-MAS upgrade patch that will attempt to convert most ASET-based props to the MAS system.  Read the MAS documentation for details.  This should allow most ASET-based IVAs to work in MAS.
 
 If you find props that don't work in VR please make a note of which IVA you're using, which system (RPM or MAS), and report it on the discord or issues tab.
+
+# 1. Install Dependencies
+
+Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. Extract it to a folder on your computer, but DO NOT install it to KSP yet.
 
 ## Automatic Installation
 
