@@ -26,8 +26,6 @@ The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/
 
 [MOARdV's Avionics Systems](https://github.com/MOARdV/AvionicsSystems/releases) and [RasterPropMonitor](https://forum.kerbalspaceprogram.com/index.php?/topic/190737-18x-112x-rasterpropmonitor-adopted/) are two systems that drive all the interactivity in IVAs.  RasterPropMonitor (RPM) is older and has a wider range of support.  MOARdV's Avionics Systems (MAS) is newer and doesn't have as many IVAs built on it.  KerbalVR primarily supports RPM, but as of version 0.8.1 will also work with MAS.  You can install both RPM and MAS and they should work together, but at higher performance cost.  You can also install MAS alone and enable the ASET-to-MAS upgrade patch that will attempt to convert most ASET-based props to the MAS system.  Read the MAS documentation for details.  This should allow most ASET-based IVAs to work in MAS.
 
-_**If you have MAS installed you must install `KerbalVR-MAS.dll` from the `Optional Mods` folder into the `GameData\KerbalVR\Plugins` folder.**_
-
 If you find props that don't work in VR please make a note of which IVA you're using, which system (RPM or MAS), and report it on the discord or issues tab.
 
 ## Automatic Installation
