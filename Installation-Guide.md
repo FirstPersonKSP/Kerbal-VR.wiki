@@ -99,3 +99,7 @@ When you get to the main menu, you should see VR headsets on the kerbals.  If yo
 # 6. How to Fly
 
 See the user guide for instructions on how to control the ship: https://github.com/JonnyOThan/Kerbal-VR/wiki/User-Guide
+
+# 7. Support
+
+If you run into any problems, please report them on the [Discord Server](https://discord.gg/vBDzZAq3AF) and include your [ksp.log file](https://gist.github.com/JonnyOThan/04c2074b56f78e56d115621effee30f9)
