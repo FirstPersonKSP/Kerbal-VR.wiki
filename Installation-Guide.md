@@ -20,7 +20,7 @@ Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-
 
 ## A note on IVA selection
 
-The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) are the primary development platform for VR.  They will give you the richest VR experience since they were designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  _**Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default**_.
+The pods from [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) are the primary development platform for VR.  They will give you the richest VR experience since they were designed from the ground up with VR in mind.  However, KSA does not include IVAs for all the stock parts.  [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/211932-112x-de_ivaextension-adopted-aset-ivas-for-all-stock-pods/) has been the standard IVA pack for all stock pods for a long time now, but they do not include many props that you may want when playing in VR.  You can install both of these if you also install [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/) which allows selecting different IVAs for the same set of parts.  _**Note that with Reviva you must actively select the IVA to use, or else you will just get the stock default**_.
 
 ## MAS vs RPM
 
@@ -56,7 +56,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
 ### Choose an IVA Pack:
 
-Read the [notes on IVA selection](#a-note-on-iva-selection) above and install either [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) or [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/186715-18x-de_ivaextension-for-all-the-stock-pod-ivas/) (or both and [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/)).
+Read the [notes on IVA selection](#a-note-on-iva-selection) above and install either [KSA IVA Upgrade](https://forum.kerbalspaceprogram.com/index.php?/topic/208598-ksa-iva-upgrade-adopted-mk1-stock-parts/) or [DE_IVAExtension](https://forum.kerbalspaceprogram.com/index.php?/topic/211932-112x-de_ivaextension-adopted-aset-ivas-for-all-stock-pods/) (or both and [Reviva](https://forum.kerbalspaceprogram.com/index.php?/topic/206744-112x-reviva-the-iva-revival-and-editorflight-switcher-now-with-airplane-plus-bdb-apollo-cm-075-29th-apr-2022/)).
 
 # 2. Verify
 
