@@ -16,7 +16,7 @@ You can play KerbalVR directly with an Oculus link cable (or whatever other Stea
 
 # 1. Install Dependencies
 
-Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT install it yet.
+Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. Extract it to a folder on your computer, but DO NOT install it to KSP yet.
 
 ## A note on IVA selection
 
