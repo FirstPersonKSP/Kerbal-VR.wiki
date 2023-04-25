@@ -84,7 +84,7 @@ To board the pod, grab the hatch lever/wheel/handle and move it.
 
 ## Command Seat
 
-* Use the grip button on the seat to enter it
+* Use the SeatInteract button on the seat to enter it
 * Move the flightstick and throttle just like in IVA
 * Press jump to exit the seat
 
