@@ -6,7 +6,7 @@ This is complicated, please follow the steps carefully.  Start from a clean inst
 
 # Upgrading from a previous install
 
-If you already have KerbalVR and you're just upgrading to a newer version, you don't need to follow this entire guide.  Read the release notes carefully for any new dependencies or files to install.  Then delete your old KerbalVR folder and replace it with the new one.
+If you already have this fork of KerbalVR and you're just upgrading to a newer version, you don't need to follow this entire guide.  Read the release notes carefully for any new dependencies or files to install.  Then delete your old KerbalVR folder and replace it with the new one.
 
 # Supported Platforms
 
