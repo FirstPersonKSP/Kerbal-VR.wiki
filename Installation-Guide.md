@@ -83,7 +83,9 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 * Waterfall
 * TUFX version 1.0.5 and later
 * EnvironmentalVisualEnhancements & Scatterer:
-  * If you are using the most recent version of blackrack's volumetric clouds that include rain droplets (released August 26 2023), install [this file](https://github.com/JonnyOThan/Kerbal-VR/files/12777941/RaymarchedClouds-VR-8.26.23.zip) over the top of your EVE install.
+  * If you are using the most recent version of blackrack's volumetric clouds that include rain droplets (released August 26 2023), install 
+[RaymarchedClouds-VR-8.26.23.zip](https://github.com/JonnyOThan/Kerbal-VR/files/12777949/RaymarchedClouds-VR-8.26.23.zip)
+ over the top of your EVE install.
   * If you are using the previous version of blackrack's volumetric clouds that includes storms (released May 21 2023), you don't need to do anything special.
   * If you are using the older version of blackrack's volumetric clouds that does not include storms, copy the EnvironmentalVisualEnhancements folder from KerbalVR's `Optional Mods` folder over the top of your EVE install.
   * If you are using scatterer **and aren't using blackrack's volumetric clouds**, copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.
