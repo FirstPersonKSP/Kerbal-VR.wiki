@@ -26,7 +26,7 @@ If you find props that don't work in VR please make a note of which IVA you're u
 
 # 1. Install Dependencies
 
-Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. Extract it to a folder on your computer, but DO NOT install it to KSP yet.
+Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-VR/releases. DO NOT click “download zip file” on the main GitHub page.  Extract the KerbalVR zip to a folder on your computer, but DO NOT install it to KSP yet.
 
 ## Automatic Installation
 
