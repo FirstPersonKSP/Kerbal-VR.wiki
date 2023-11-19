@@ -30,6 +30,8 @@ To go EVA: find the hatch lever, use the grip button on the controller, and turn
 
 The mk2LanderCan from KSA IVA Upgrade has a steering yoke on the left seat.  Rotate it to steer rover wheels, and push it forwards or back to control the wheel throttle.
 
+If you're having trouble using a small button or switch, hold the PinchIndex and PinchThumb actions while not near any objects to summon a pointer object that you can use to push buttons and move switches.
+
 # FreeIVA
 
 KerbalVR now supports FreeIVA, which allows you to get out of your seat and move around the ship.
