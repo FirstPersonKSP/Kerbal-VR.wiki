@@ -4,7 +4,7 @@ See the installation guide: https://github.com/JonnyOThan/Kerbal-VR/wiki/Install
 
 To toggle VR in the flight scene, press alt-v.  This should allow you to use the mouse to click on things if necessary.
 
-The headset will reset its neutral position whenever you press the C key.
+The headset will reset its neutral position whenever you press the C key.  You should also be able to do this from inside VR mode by pressing the system button to enter the SteamVR settings.
 
 # IVA Mode
 
