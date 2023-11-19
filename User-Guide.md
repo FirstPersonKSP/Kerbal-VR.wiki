@@ -36,7 +36,7 @@ If you're having trouble using a small button or switch, hold the PinchIndex and
 
 KerbalVR now supports FreeIVA, which allows you to get out of your seat and move around the ship.
 
-To unbuckle, press the harness release button on your chest or by your side with your fingertip.  If it's an airliner-style buckle, use the grip button to lift the lever.  You can also press the `SeatInteract` action.  To get into an empty seat, interact with its harness button or lever in the same way.  All of the props that can be manipulated with FreeIva can also be grabbed in VR.
+To unbuckle, press the harness release button on your chest or by your side with your fingertip.  If it's an airliner-style buckle, use the grip button to lift the lever.  You can also press the `SeatInteract` action.  To get into an empty seat, interact with its harness button or lever in the same way.  All of the props that can be manipulated with FreeIva can also be grabbed in VR.  You can also move yourself around by using the grip button on any railings or the walls and pulling yourself around.
 
 * Left Thumbstick: Move
 * Right Thumbstick: Turn
@@ -44,7 +44,7 @@ To unbuckle, press the harness release button on your chest or by your side with
 * Click left thumbstick: toggle crouch
 * Click right thumbstick: toggle roll/yaw on horizontal axis
 * Triggers: Vertical movement (ladders or zero-g only)
-* Grip button: grab prop
+* Grip button: grab prop, railing, ladder, or wall
 * PinchIndex/PinchThumb: use prop (PinchIndex for cameras, fire extinguishers; PinchThumb for flashlights, etc.)
 
 
