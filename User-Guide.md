@@ -34,7 +34,7 @@ The mk2LanderCan from KSA IVA Upgrade has a steering yoke on the left seat.  Rot
 
 KerbalVR now supports FreeIVA, which allows you to get out of your seat and move around the ship.
 
-To unbuckle, press the harness release button on your chest or by your side with your fingertip.  If it's an airliner-style buckle, use the grip button to lift the lever.  You can also press the `SeatInteract` action.  To get into an empty seat, interact with its harness button or lever in the same way.
+To unbuckle, press the harness release button on your chest or by your side with your fingertip.  If it's an airliner-style buckle, use the grip button to lift the lever.  You can also press the `SeatInteract` action.  To get into an empty seat, interact with its harness button or lever in the same way.  All of the props that can be manipulated with FreeIva can also be grabbed in VR.
 
 * Left Thumbstick: Move
 * Right Thumbstick: Turn
@@ -42,6 +42,9 @@ To unbuckle, press the harness release button on your chest or by your side with
 * Click left thumbstick: toggle crouch
 * Click right thumbstick: toggle roll/yaw on horizontal axis
 * Triggers: Vertical movement (ladders or zero-g only)
+* Grip button: grab prop
+* PinchIndex/PinchThumb: use prop (PinchIndex for cameras, fire extinguishers; PinchThumb for flashlights, etc.)
+
 
 # EVA Mode
 
