@@ -10,7 +10,7 @@ The headset will reset its neutral position whenever you press the C key.  You s
 
 To press buttons inside the cockpit, extend either index finger and simply push the button with the tip of your finger.
 
-To move switches, extend your index finger and move the switch up or down.  Moving quickly generally works better.
+To move switches, extend your index finger and move the switch up or down.  Moving at a medium speed generally works better.
 
 Some switches and buttons have covers; in order to move or press them you must fully open the cover by lifting it with your index finger.
 
