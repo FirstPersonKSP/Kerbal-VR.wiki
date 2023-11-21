@@ -40,8 +40,8 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases
 * https://ksp.sarbian.com/jenkins/job/ModuleManager/162/artifact/ModuleManager-4.2.2.zip
-* https://spacedock.info/mod/1204/ASET%20Props
-* https://spacedock.info/mod/1213/ASET%20Avionics
+* https://spacedock.info/mod/3240/ASET%20Consolidated%20Props%20Pack
+* https://spacedock.info/mod/3239/ASET%20Consolidated%20Avionics%20Pack
 * https://github.com/KSPModdingLibs/HarmonyKSP/releases
 * https://github.com/linuxgurugamer/Through-The-Eyes/releases
 * https://github.com/linuxgurugamer/ToolbarControl/releases
