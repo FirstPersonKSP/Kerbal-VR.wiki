@@ -81,6 +81,7 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 
 * Parallax
 * Waterfall
+* Planetshine
 * TUFX version 1.0.5 and later
 * EnvironmentalVisualEnhancements & Scatterer:
   * If you are using the most recent version of blackrack's volumetric clouds that include rain droplets (released August 26 2023), install 
