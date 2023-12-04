@@ -1,8 +1,8 @@
+**This is complicated, please follow the steps carefully**.  Start from a clean install of KSP 1.12.3 or later.
+
 This mod is still in very early development. The primary focus is on flying a ship in IVA and moving around in EVA. As such no other scenes are supported: map mode, VAB, any kind of UI interaction, etc. Keeping that in mind, you are welcome to try it out and report any issues or feedback.
 
 Note the native dependencies for KerbalVR are only built for windows currently - if you are a linux or mac user please get in touch!
-
-This is complicated, please follow the steps carefully.  Start from a clean install of KSP 1.12.3 or later.
 
 # Upgrading from a previous install
 
