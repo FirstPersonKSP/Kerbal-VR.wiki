@@ -12,7 +12,7 @@ If you already have this fork of KerbalVR and you're just upgrading to a newer v
 
 KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.
 
-You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  However not many things in KerbalVR use it yet.
+You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  Note that it is difficult to move around in IVA mode when not using a controller (you must grab the walls and pull), and moving in EVA mode is not supported at all.
 
 ## A note on IVA selection
 
