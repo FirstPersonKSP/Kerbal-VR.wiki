@@ -10,7 +10,7 @@ If you already have this fork of KerbalVR and you're just upgrading to a newer v
 
 # Supported Platforms
 
-KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.
+KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.  KerbalVR should work on any SteamVR-supported headset.
 
 You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  Note that it is difficult to move around in IVA mode when not using a controller (you must grab the walls and pull), and moving in EVA mode is not supported at all.
 
@@ -30,7 +30,7 @@ Download the most recent release zip file: https://github.com/JonnyOThan/Kerbal-
 
 ## Automatic Installation
 
-The zip file contains a .ckan file which you can use to get all the dependencies.  (CKAN is a mod manager, you can get it here: https://github.com/KSP-CKAN/CKAN/releases).  In CKAN, go to `Settings -> Compatible Game Versions` and check the boxes for KSP 1.8 and 1.12 (not all dependencies are officially supported on the latest version, but they do work).  Then go to `File -> Install from .ckan` and select the `KerbalVR-dependencies.ckan` file.  You will then be presented with some options about what to install.  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtension and Reviva are listed as suggestions.  Read the [notes on IVA selection](#a-note-on-iva-selection) above before deciding what to install.
+The zip file contains a .ckan file which you can use to get all the dependencies.  (CKAN is a mod manager, you can get it here: https://github.com/KSP-CKAN/CKAN/releases).  In CKAN, go to `Settings -> Compatible Game Versions` and check the boxes for KSP 1.8-1.12 (not all dependencies are officially supported on the latest version, but they do work).  Then go to `File -> Install from .ckan` and select the `KerbalVR-dependencies.ckan` file.  You will then be presented with some options about what to install.  KSA IVA Upgrade is listed as a dependency, and DE_IVAExtension and Reviva are listed as suggestions.  Read the [notes on IVA selection](#a-note-on-iva-selection) above before deciding what to install.
 
 After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 
@@ -39,7 +39,7 @@ After installing the dependencies with CKAN, continue with [Step 2](#2-verify).
 ### Dependencies
 
 * https://github.com/JonnyOThan/RasterPropMonitor/releases
-* https://ksp.sarbian.com/jenkins/job/ModuleManager/162/artifact/ModuleManager-4.2.2.zip
+* https://ksp.sarbian.com/jenkins/job/ModuleManager/162/artifact/ModuleManager-4.2.3.zip
 * https://spacedock.info/mod/3240/ASET%20Consolidated%20Props%20Pack
 * https://spacedock.info/mod/3239/ASET%20Consolidated%20Avionics%20Pack
 * https://github.com/KSPModdingLibs/HarmonyKSP/releases
