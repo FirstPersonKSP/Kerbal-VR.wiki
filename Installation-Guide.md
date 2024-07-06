@@ -10,7 +10,7 @@ If you already have this fork of KerbalVR and you're just upgrading to a newer v
 
 # Supported Platforms
 
-KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.  KerbalVR should work on any SteamVR-supported headset.
+KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.  KerbalVR should work on any SteamVR-supported headset.  There have been reports that the SteamVR Beta and especially the theater mode do not work with KerbalVR.  Use SteamVR 2.3.
 
 You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  Note that it is difficult to move around in IVA mode when not using a controller (you must grab the walls and pull), and moving in EVA mode is not supported at all.
 
@@ -91,7 +91,9 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
   * Version 2 (released May 21 2023): no additional steps
   * Early Access (released January 13 2023): copy the EnvironmentalVisualEnhancements folder from KerbalVR's `Optional Mods` folder over the top of your EVE install.
 * Non-volumetric EnvironmentalVisualEnhancementsRedux version 1.11.7.1 and later
-* Non-volumetric Scatterer: Install version 0.0838, then copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.
+* Non-volumetric Scatterer: 
+    * Version 0.0876 or later likely does not require any modification - please get in touch if you can confirm this or have any issues with it.
+    * For version 0.0838, copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.
   ![image](https://user-images.githubusercontent.com/9804078/201521975-3f9eda84-aa6d-4019-ae17-fbcb4b5592f4.png)
 
 * Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
