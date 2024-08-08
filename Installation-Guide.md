@@ -93,7 +93,10 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 * Non-volumetric EnvironmentalVisualEnhancementsRedux version 1.11.7.1 and later
 * Non-volumetric Scatterer: 
     * Version 0.0876 or later have not been tested.
-    * Install version 0.0838, then copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.
+    * Install version 0.0838:  
+![image](https://github.com/user-attachments/assets/df9c4f0c-4dd0-4ec4-b78c-d28988ee700f)
+
+    * Then copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.  
   ![image](https://user-images.githubusercontent.com/9804078/201521975-3f9eda84-aa6d-4019-ae17-fbcb4b5592f4.png)
 
 * Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
