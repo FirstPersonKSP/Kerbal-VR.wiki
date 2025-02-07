@@ -83,21 +83,20 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 * Waterfall
 * Planetshine
 * TUFX version 1.0.5 and later
-* Blackrack's Volumetric Clouds:
-  * Version 4 (released December 12 2023) is not supported.
-  * Version 3 (released August 26 2023): copy 
-[RaymarchedClouds-VR-8.26.23.zip](https://github.com/JonnyOThan/Kerbal-VR/files/12777949/RaymarchedClouds-VR-8.26.23.zip)
- over the top of your EVE install.
-  * Version 2 (released May 21 2023): no additional steps
-  * Early Access (released January 13 2023): copy the EnvironmentalVisualEnhancements folder from KerbalVR's `Optional Mods` folder over the top of your EVE install.
-* Non-volumetric EnvironmentalVisualEnhancementsRedux version 1.11.7.1 and later
-* Non-volumetric Scatterer: 
-    * Version 0.0876 or later have not been tested.
-    * Install version 0.0838:  
-![image](https://github.com/user-attachments/assets/df9c4f0c-4dd0-4ec4-b78c-d28988ee700f)
+## Scatterer
 
-    * Then copy the Scatterer folder from KerbalVR's `Optional Mods` over the top of your scatterer install.  
-  ![image](https://user-images.githubusercontent.com/9804078/201521975-3f9eda84-aa6d-4019-ae17-fbcb4b5592f4.png)
+Install as normal, then copy the Scatterer directory from KerbalVR/Optional Mods on top of the one in your GameData directory and overwrite the existing files.
+
+## Volumetric Clouds
+
+If you have blackrack's volumetric clouds, install it as normal.  Then install the contents of one of the KerbalVR/OptionalMods/VolumetricClouds folders into GameData, overwriting any existing files.  Note that VolumetricClouds-v2 is empty; it does not need any special treatment.
+
+For reference, release dates of each version are below:
+
+ * v1 - January 14, 2023
+ * v2 - May 21 through June 7, 2023
+ * v3 - August 20 through 26, 2023
+ * v4 - December 22, 2023 through July 16, 2024
 
 * Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
 
