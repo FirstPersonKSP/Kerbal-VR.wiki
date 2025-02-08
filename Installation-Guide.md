@@ -79,17 +79,20 @@ Copy the `GameData` _**and**_ `KSP_x64_Data` folders to your root KSP directory.
 
 KerbalVR is compatible with the following visual mods, with the given requirements:
 
-* Parallax
+* Parallax (and continued)
 * Waterfall
 * Planetshine
 * TUFX version 1.0.5 and later
+* Deferred
+* EnvironmentalVisualEnhancements version 1.11.7.1 and later
+
 ## Scatterer
 
 Install as normal, then copy the Scatterer directory from KerbalVR/Optional Mods on top of the one in your GameData directory and overwrite the existing files.
 
 ## Volumetric Clouds
 
-If you have blackrack's volumetric clouds, install it as normal.  Then install the contents of one of the KerbalVR/OptionalMods/VolumetricClouds folders into GameData, overwriting any existing files.  Note that VolumetricClouds-v2 is empty; it does not need any special treatment.
+If you have blackrack's volumetric clouds, install it as normal (including its version of scatterer and eve).  Then install the contents of one of the KerbalVR/OptionalMods/VolumetricClouds folders into GameData, overwriting any existing files.  Note that VolumetricClouds-v2 is empty; it does not need any special treatment.
 
 For reference, release dates of each version are below:
 
@@ -98,7 +101,9 @@ For reference, release dates of each version are below:
  * v3 - August 20 through 26, 2023
  * v4 - December 22, 2023 through July 16, 2024
 
-* Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
+## EVE & Scatterer Configs
+
+Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
 
 Other visual mods are untested; use them at your own risk.
 
