@@ -109,11 +109,13 @@ Other visual mods are untested; use them at your own risk.
 
 # 6. Running the game
 
-Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc).  Make sure SteamVR is *closed*.  Launch KSP like you normally would.  SteamVR should launch itself.  If it doesn't, something probably isn't installed correctly.  (Note: after you've got KerbalVR running successfully, you don't have to close SteamVR to launch KSP.  This is just a diagnostic step to make sure things are working).
-
-The install checker will run during loading; if you see a KerbalVR dialog box, follow its instructions.
-
-When you get to the main menu, you should see VR headsets on the kerbals.  If you don't, something isn't installed correctly.  Load into your game like normal.  Once you get to the flight scene (actually controlling a ship), press alt-V to activate VR mode.
+ 1. Connect your headset to your PC (using a link cable, virtual desktop, ALVR, etc)
+ 2. Launch SteamVR
+ 3. Launch KSP (note that it's normal that nothing will show up in the headset at this point)
+ 4. The install checker will run during loading; if you see a KerbalVR dialog box, follow its instructions.
+ 5. When you get to the main menu, you should see VR headsets on the kerbals.  If you don't, something isn't installed correctly.  
+ 6. Press alt-v to activate VR mode and verify that it works in the headset.  Currently, the main menu isn't interactive in VR - but this is just to check that it's working.
+ 7. Load into your game like normal.  Once you get to the flight scene (actually controlling a ship), press alt-V to activate VR mode.
 
 # 7. How to Fly
 
