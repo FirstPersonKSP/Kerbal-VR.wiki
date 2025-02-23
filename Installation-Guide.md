@@ -10,7 +10,7 @@ If you already have this fork of KerbalVR and you're just upgrading to a newer v
 
 # Supported Platforms
 
-KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.  KerbalVR should work on any SteamVR-supported headset.  There have been reports that the SteamVR Beta and especially the theater mode do not work with KerbalVR.  Use SteamVR 2.3.
+KerbalVR uses [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) - you must install it in Steam if you don't already have it.  KerbalVR should work on any SteamVR-supported headset.  There have been reports that the SteamVR Beta and especially the theater mode do not work with KerbalVR.  Use SteamVR 2.8.
 
 You can play KerbalVR directly with an Oculus link cable (or whatever other SteamVR connection your headset supports), [Virtual Desktop](https://www.vrdesktop.net/), or [ALVR](https://github.com/alvr-org/ALVR).  Both Virtual Desktop and ALVR support playing without controllers, but only ALVR supports individual finger tracking.  Note that it is difficult to move around in IVA mode when not using a controller (you must grab the walls and pull), and moving in EVA mode is not supported at all.
 
