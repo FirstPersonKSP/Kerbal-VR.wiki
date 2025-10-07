@@ -100,10 +100,13 @@ For reference, release dates of each version are below:
  * v2 - May 21 through June 7, 2023
  * v3 - August 20 through 26, 2023
  * v4 - December 22, 2023 through July 16, 2024
+ * v5 - September 28 2025 and later
 
 ## EVE & Scatterer Configs
 
 Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
+
+## Everything Else
 
 Other visual mods are untested; use them at your own risk.
 
