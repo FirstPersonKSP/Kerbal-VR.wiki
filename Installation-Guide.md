@@ -86,7 +86,7 @@ KerbalVR is compatible with the following visual mods, with the given requiremen
 * Deferred
 * EnvironmentalVisualEnhancements version 1.11.7.1 and later
 
-## Scatterer
+## Scatterer (Non-Volumetric Cloudsn only!)
 
 Install as normal, then copy the Scatterer directory from KerbalVR/Optional Mods on top of the one in your GameData directory and overwrite the existing files.
 
