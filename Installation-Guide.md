@@ -107,10 +107,6 @@ For reference, release dates of each version are below:
 
 Visual mod packs that depend on scatterer and EVE (AVP, BoulderCo, Spectra, etc) should work as long as you follow the above requirements.
 
-## ThroughTheEyes
-
-If you have Deferred AND Volumetric Clouds v5, install the files from ThroughTheEyes included in this directory on top of your existing ThroughTheEyes install.
-
 ## Everything Else
 
 Other visual mods are untested; use them at your own risk.
